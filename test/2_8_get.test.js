@@ -17,7 +17,7 @@ describe("get", () => {
 
     const conf = new NodeConfManager(CONF_FILE, true);
 
-    before(() => {
+    beforeAll(() => {
 
         conf.clear();
 
@@ -25,7 +25,7 @@ describe("get", () => {
 
     });
 
-    after(() => {
+    afterAll(() => {
 
         conf.clear();
 

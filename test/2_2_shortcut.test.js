@@ -17,7 +17,7 @@ describe("shortcut", () => {
 
     const conf = new NodeConfManager(CONF_FILE);
 
-    before(() => {
+    beforeAll(() => {
 
         conf.clear();
 
@@ -29,7 +29,7 @@ describe("shortcut", () => {
         conf.clear();
     });
 
-    after(() => {
+    afterAll(() => {
 
         conf.clear();
 

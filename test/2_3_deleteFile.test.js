@@ -14,7 +14,7 @@
 
 describe("deleteFile", () => {
 
-    after(() => {
+    afterAll(() => {
 
         const conf = new NodeConfManager(CONF_FILE);
 

@@ -45,7 +45,7 @@ describe("save", () => {
 
         });
 
-        after(() => {
+        afterAll(() => {
 
             conf.clear();
 

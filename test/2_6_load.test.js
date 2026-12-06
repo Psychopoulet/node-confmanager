@@ -53,7 +53,7 @@ describe("load", () => {
 
         const conf = new NodeConfManager(CONF_FILE, true);
 
-        before(() => {
+        beforeAll(() => {
 
             conf.clear();
 
@@ -65,7 +65,7 @@ describe("load", () => {
             conf.clearData().clearLimits();
         });
 
-        after(() => {
+        afterAll(() => {
 
             conf.clear();
 
@@ -136,7 +136,7 @@ describe("load", () => {
         const conf = new NodeConfManager(CONF_FILE);
         const envFile = join(__dirname, "utils", ".env");
 
-        before(() => {
+        beforeAll(() => {
 
             conf.clear();
 
@@ -168,7 +168,7 @@ describe("load", () => {
         const conf = new NodeConfManager(CONF_FILE);
         const argv = clone((0, process).argv);
 
-        before(() => {
+        beforeAll(() => {
 
             conf.clear();
 
@@ -763,7 +763,7 @@ describe("load", () => {
         const conf = new NodeConfManager(PRIO_CONF_FILE);
         const argv = clone((0, process).argv);
 
-        before(() => {
+        beforeAll(() => {
 
             conf.clear();
             conf.skeleton("marker", "string");
@@ -792,7 +792,7 @@ describe("load", () => {
 
         });
 
-        after(() => {
+        afterAll(() => {
 
             conf.clear();
 

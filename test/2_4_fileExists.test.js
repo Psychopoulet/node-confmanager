@@ -15,7 +15,7 @@
 
 describe("fileExists", () => {
 
-    after(() => {
+    afterAll(() => {
 
         const conf = new NodeConfManager(CONF_FILE);
 
